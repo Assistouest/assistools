@@ -1,0 +1,12 @@
+pub mod about;
+pub mod backup;
+pub mod cleanup;
+pub mod debloat;
+pub mod disk_usage;
+pub mod icons;
+pub mod logs;
+pub mod maintenance;
+pub mod navigation;
+pub mod theme;
+pub mod update_center;
+pub mod widgets;
